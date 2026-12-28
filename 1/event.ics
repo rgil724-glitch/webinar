@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tachles//Webinar//HE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:webinar-920b84cdcbc3@aviadshoob.co.il
+SEQUENCE:0
+DTSTAMP:20261228T154706Z
+DTSTART:20270125T180000Z
+DTEND:20270125T191500Z
+SUMMARY:השקעות לצעירים בתכל׳ס: שיעור המבוא 
+ לעולם ההשקעות (בהנחיית אביעד שוב)
+DESCRIPTION:איך מתחילים להשקיע בשוק ההון באופ
+ ן פשוט\, בטוח ואחראי ובונים עתיד של ביטח
+ ון ועצמאות כלכלית?\nבשיעור הזה נפרק לגור
+ מים את כל המונחים המורכבים\, ונהפוך את ח
+ וסר הידע וסימני השאלה להסברים פרקטיים ו
+ לדוגמאות פשוטות.\n\nקישור הכניסה לשיעור:\
+ nhttps://us06web.zoom.us/webinar/register/WN_3qSvRAfIQo6LKUHTt6i3jw
+LOCATION:https://us06web.zoom.us/webinar/register/WN_3qSvRAfIQo6LKUHTt6i3
+ jw
+URL:https://us06web.zoom.us/webinar/register/WN_3qSvRAfIQo6LKUHTt6i3jw
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:מחר בשעה 20:00 שיעור המבוא
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:עוד שעה מתחיל שיעור המבוא
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:עוד 10 דקות מתחילים
+END:VALARM
+END:VEVENT
+END:VCALENDAR
