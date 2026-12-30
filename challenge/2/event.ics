@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tachles//Challenge//HE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:challenge-2027-01-2@aviadshoob.co.il
+SEQUENCE:0
+DTSTAMP:20261230T094129Z
+DTSTART:20270123T180000Z
+DTEND:20270123T193000Z
+SUMMARY:🎯 אתגר פתיחת תיק השקעות | שיעור 2: פו
+ תחים חשבון השקעות בלייב
+DESCRIPTION:בשיעור הערב נדבר על:\n• ההבדלים בי
+ ן בנק\, קופת גמל להשקעה וחשבון מסחר עצמא
+ י\n• איך בוחרים את הפלטפורמה שהכי משתלמ
+ ת לך\n• ובסיום\, פותחים יחד בלייב חשבון ה
+ שקעות עם פטור מדמי ניהול לכל החיים ומתנ
+ ת הצטרפות של 200₪\n\n✏️ מה להכין לפני השי
+ עור: 5\,000₪ פנויים בעו״ש\, וצילום בטלפון ש
+ ל הת״ז משני הצדדים\n\nקישור הכניסה לשיעו
+ ר:\nhttps://us06web.zoom.us/meeting/register/kCMUliupQauynBB3m_eGgQ
+LOCATION:https://us06web.zoom.us/meeting/register/kCMUliupQauynBB3m_eGgQ
+URL:https://us06web.zoom.us/meeting/register/kCMUliupQauynBB3m_eGgQ
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:מחר בשעה 20:00 שיעור 2 באתגר
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:עוד שעה מתחיל שיעור 2 באתגר
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:עוד 10 דקות מתחילים
+END:VALARM
+END:VEVENT
+END:VCALENDAR

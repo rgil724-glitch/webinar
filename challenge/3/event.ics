@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tachles//Challenge//HE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:challenge-2027-01-3@aviadshoob.co.il
+SEQUENCE:0
+DTSTAMP:20261230T094129Z
+DTSTART:20270126T180000Z
+DTEND:20270126T193000Z
+SUMMARY:🎯 אתגר פתיחת תיק השקעות | שיעור 3: מד
+ דים\, קרנות סל וההשקעה הראשונה
+DESCRIPTION:השיעור האחרון של האתגר! 🚀\n\nעל מה 
+ נדבר:\n• מה ההבדל בין מדדי המניות וקרנות
+  הסל\, ואיך בוחרים\n• הדרכה על מערכת המסח
+ ר\n• ההשקעה הראשונה שלך\, צעד אחרי צעד\n\n
+ קישור הכניסה לשיעור:\nhttps://us06web.zoom.us/meeting/r
+ egister/kCMUliupQauynBB3m_eGgQ
+LOCATION:https://us06web.zoom.us/meeting/register/kCMUliupQauynBB3m_eGgQ
+URL:https://us06web.zoom.us/meeting/register/kCMUliupQauynBB3m_eGgQ
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:מחר בשעה 20:00 שיעור 3 באתגר
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:עוד שעה מתחיל שיעור 3 באתגר
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:עוד 10 דקות מתחילים
+END:VALARM
+END:VEVENT
+END:VCALENDAR

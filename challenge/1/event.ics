@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tachles//Challenge//HE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:challenge-2027-01-1@aviadshoob.co.il
+SEQUENCE:0
+DTSTAMP:20261230T094129Z
+DTSTART:20270119T180000Z
+DTEND:20270119T193000Z
+SUMMARY:🎯 אתגר פתיחת תיק השקעות | שיעור 1
+DESCRIPTION:איך מתחילים להשקיע בשוק ההון באופ
+ ן פשוט\, בטוח ואחראי ובונים עתיד של ביטח
+ ון ועצמאות כלכלית?\n\nבשיעור זה נפרק לגור
+ מים את כל המונחים המורכבים\, ונהפוך את ח
+ וסר הידע וסימני השאלה בעולם הכסף וההשקע
+ ות - להסברים פרקטיים ולדוגמאות שיהיו הר
+ בה יותר פשוטים ומעניינים משנדמה לכם.\n\nק
+ ישור הכניסה לשיעור:\nhttps://us06web.zoom.us/meeting/reg
+ ister/kCMUliupQauynBB3m_eGgQ
+LOCATION:https://us06web.zoom.us/meeting/register/kCMUliupQauynBB3m_eGgQ
+URL:https://us06web.zoom.us/meeting/register/kCMUliupQauynBB3m_eGgQ
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:מחר בשעה 20:00 שיעור 1 באתגר
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT1H
+DESCRIPTION:עוד שעה מתחיל שיעור 1 באתגר
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT10M
+DESCRIPTION:עוד 10 דקות מתחילים
+END:VALARM
+END:VEVENT
+END:VCALENDAR
